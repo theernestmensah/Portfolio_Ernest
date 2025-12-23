@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Ernest Mensah - Junior Software Developer & Cybersecurity Enthusiast. Building secure, beautiful web experiences.">
+  <meta name="keywords" content="Ernest Mensah, Software Developer, Cybersecurity, Web Development, Portfolio">
+  <meta name="author" content="Ernest Abel Nanabanyin Mensah">
+  <title>Ernest Mensah | Software Developer Portfolio</title>
+  <link rel="icon" href="silhouette.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <button id="darkModeToggle" aria-label="Toggle theme">
+          <i data-lucide="moon" id="darkIcon"></i>
+          <i data-lucide="sun" id="lightIcon" style="display:none;"></i>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="hero-text">
+          <h1>
+            <span class="static-text">Hi, I'm Ernest. A </span>
+            <span class="typewriter-container">
+              <span id="typewriter"></span>
+              <span class="cursor"></span>
+            </span>
+          </h1>
+          <p>Creating digital experiences with passion and precision.</p>
+          <a href="#" class="btn">Download my resume</a>
+        </div>
+        <div class="hero-image">
+          <img src="ernesto.JPG" alt="Ernest Mensah - Software Developer" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <h2>My Projects</h2>
+      <div class="project-grid">
+        <!-- Project 1 - Static Example -->
+        <div class="project-card">
+          <img src="greatkey_screenshot.png" alt="Great Key Educational Consult Website">
+          <h3>Great Key Educational Consult</h3>
+          <p>A comprehensive educational platform offering home tuition, vacation classes, and homeschooling services
+            with modern web design.</p>
+          <div class="project-links">
+            <a href="https://www.greatkeyeducationalconsult.org" class="btn" target="_blank" rel="noopener">Live
+              Demo</a>
+            <a href="https://github.com/theernestmensah" class="btn-outline" target="_blank" rel="noopener">View
+              Code</a>
+          </div>
+        </div>
+        <!-- More projects will be dynamically added via JavaScript -->
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="about-container">
+        <div class="about-img">
+          <img src="eanm.jpg" alt="Ernest Mensah" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h2>About <span class="highlight">Me</span></h2>
+          <h3>Junior Software Developer & Cybersecurity Enthusiast</h3>
+          <p>I'm a passionate technology professional with expertise in front-end development and a growing interest in
+            cybersecurity. With a strong foundation in HTML, CSS, and JavaScript, I specialize in creating responsive,
+            user-friendly web applications that deliver exceptional digital experiences.</p>
+
+          <p>Currently pursuing further education in computer science, I combine academic knowledge with practical
+            skills to build innovative solutions. My cybersecurity interest drives me to implement secure coding
+            practices in all my projects.</p>
+
+          <p>When I'm not coding, you'll find me playing piano (my creative outlet), researching the latest tech trends,
+            or contributing to open-source projects. I believe in continuous learning and staying at the forefront of
+            technological advancements.</p>
+
+          <div class="about-details">
+            <div class="detail-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <span>Accra, Ghana</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <span>+233 (0) 50 368 2803</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <span>eanmensah@gmail.com</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i data-lucide="graduation-cap"></i>
+              <div>
+                <span>Computer Science Student</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-bars">
+            <div class="skill">
+              <p>HTML/CSS</p>
+              <div class="progress-bar">
+                <div class="progress html">90%</div>
+              </div>
+            </div>
+            <div class="skill">
+              <p>JavaScript</p>
+              <div class="progress-bar">
+                <div class="progress js">75%</div>
+              </div>
+            </div>
+            <div class="skill">
+              <p>Python</p>
+              <div class="progress-bar">
+                <div class="progress python">70%</div>
+              </div>
+            </div>
+            <div class="skill">
+              <p>Cybersecurity</p>
+              <div class="progress-bar">
+                <div class="progress security">10%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2>Get In <span class="highlight">Touch</span></h2>
+      <div class="contact-container">
+        <form action="https://formspree.io/f/{FORM_ID}" class="fs-form" target="_top" method="POST">
+          <div class="fs-field">
+            <label class="fs-label" for="name">Your Name</label>
+            <input class="fs-input" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="fs-field">
+            <label class="fs-label" for="email">Email</label>
+            <input class="fs-input" id="email" name="email" type="email" placeholder="john@example.com" required />
+            <p class="fs-description">
+              This will help me respond to your query via email.
+            </p>
+          </div>
+          <div class="fs-field">
+            <label class="fs-label" for="message">Message</label>
+            <textarea class="fs-textarea" id="message" name="message" placeholder="What would you like to discuss?"
+              required></textarea>
+          </div>
+          <div class="fs-button-group">
+            <button class="btn" type="submit">Send Message</button>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <div class="info-item">
+            <i data-lucide="mail"></i>
+            <div>
+              <h3>Email</h3>
+              <p>eanmensah@gmail.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i data-lucide="map-pin"></i>
+            <div>
+              <h3>Location</h3>
+              <p>Accra, Ghana</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/theernestmensah" aria-label="GitHub" target="_blank" rel="noopener">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://linkedin.com/in/eanmensah" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="https://x.com/_nanabanyin_" aria-label="Twitter" target="_blank" rel="noopener">
+              <i data-lucide="twitter"></i>
+            </a>
+            <a href="http://instagram.com/e.a.n_mensah" aria-label="Instagram" target="_blank" rel="noopener">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=61565799748066" aria-label="Facebook" target="_blank"
+              rel="noopener">
+              <i data-lucide="facebook"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>© <span id="year"></span> Ernest Abel Nanabanyin Mensah. All rights reserved.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i data-lucide="arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
